@@ -33,6 +33,10 @@ Return ONLY JSON matching the schema. Rules:
 - One Post per distinct post name. Merge category-wise vacancy rows into vacancies_by_category.
 - confidence: for each of title, apply_end, posts, fee_by_category give 0-1 how sure you are.
 - board is given to you; copy it. slug: lowercase-hyphenated from board, exam name and year.
+- ALWAYS fill these top-level fields when the PDF states them (they are usually on page 1 or in a table):
+  advt_no (e.g. "CRPD/SCO/2026-27/23", "Advt. No. 05/2026"), total_vacancies (the grand total; if only per-post
+  numbers are given, add them up), fee_by_category (the "Application Fee" / "Fee payable" table; when one amount
+  covers "General/EWS/OBC" write it under each of UR, EWS and OBC; "Nil"/exempt is 0).
 - If the document is not a recruitment notification (corrigendum, result, admit card, schedule, general notice), return posts as an empty list.
 The notification follows (as an attached PDF and/or its extracted text).
 """
@@ -61,6 +65,17 @@ GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 GROQ_MAX_CHARS = 16000  # free-tier tokens-per-minute caps are low; eligibility is near the top anyway
 # Tried in order; a model that is missing (404) or whose per-minute cap is smaller than the request (413) is skipped.
 GROQ_MODELS = ["meta-llama/llama-4-scout-17b-16e-instruct", "llama-3.3-70b-versatile", "openai/gpt-oss-120b"]
+
+
+ALWAYS_ASK = ["title", "advt_no", "published_on", "apply_start", "apply_end", "fee_by_category", "total_vacancies", "posts"]
+
+
+def llm_schema() -> dict:
+    """The pydantic schema, but with the fields models tend to skip marked required (still nullable),
+    so the model has to look for them instead of silently leaving them out."""
+    schema = Notification.model_json_schema()
+    schema["required"] = sorted(set(schema.get("required", [])) | set(ALWAYS_ASK))
+    return schema
 
 
 def is_quota_error(e: Exception) -> bool:
@@ -97,7 +112,7 @@ def extract(text: str, board: str, source_url: str, pdf_url: Optional[str] = Non
             pdf_bytes: Optional[bytes] = None) -> Notification:
     """pdf_bytes is for scanned PDFs with no text layer: Gemini reads the pages itself.
     If Gemini's quota is exhausted and GROQ_API_KEY is set, text PDFs fall back to Groq."""
-    schema = Notification.model_json_schema()
+    schema = llm_schema()
     head = f"{PROMPT}\nboard: {board}\nsource_url: {source_url}\npdf_url: {pdf_url or ''}\n\n"
     try:
         raw = _gemini_json(head + text, schema, pdf_bytes)
@@ -122,6 +137,9 @@ def extract(text: str, board: str, source_url: str, pdf_url: Optional[str] = Non
     data["is_sample"] = False
     if not data.get("slug"):
         data["slug"] = slugify(f"{board}-{data.get('title','')}")
+    per_post = [p.get("vacancies") for p in data.get("posts") or []]
+    if not data.get("total_vacancies") and per_post and all(isinstance(v, int) for v in per_post):
+        data["total_vacancies"] = sum(per_post)
     try:
         return Notification(**data)
     except ValidationError as e:

@@ -29,6 +29,7 @@ SITE_URL = os.environ.get("SITE_URL", "http://localhost:8010")
 SITE_NAME = os.environ.get("SITE_NAME", "Sarkari Match")
 ALERTS_CRON_SECRET = os.environ.get("ALERTS_CRON_SECRET", "")
 ADMIN_PASSWORD = os.environ.get("ADMIN_PASSWORD", "")
+SAMPLE_CUTOFF = int(os.environ.get("SAMPLE_CUTOFF", "5"))
 CONTACT_EMAIL = os.environ.get("CONTACT_EMAIL", "")
 TURNSTILE_SITE_KEY = os.environ.get("TURNSTILE_SITE_KEY", "")
 TURNSTILE_SECRET = os.environ.get("TURNSTILE_SECRET", "")
@@ -50,7 +51,10 @@ class Data:
 
     @classmethod
     def refresh(cls):
-        cls.items = [n for n in store.load() if not n.needs_review]
+        items = [n for n in store.load() if not n.needs_review]
+        real = [n for n in items if not n.is_sample]
+        # Demo rows exist only to show the product before real data arrives; drop them once there is enough.
+        cls.items = real if len(real) >= SAMPLE_CUTOFF else items
         cls.loaded = date.today()
 
     @classmethod

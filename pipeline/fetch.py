@@ -69,6 +69,15 @@ def discover_uppsc(session: requests.Session) -> List[Dict[str, str]]:
     return out
 
 
+def uppsc_open_session(session: requests.Session, enclosure_url: str) -> str:
+    """Re-create the listing -> advertisement page visit an enclosure link needs; returns the Referer to send."""
+    m = re.search(r"ID=(\d+)", enclosure_url)
+    ad_url = UPPSC_AD.format(id=m.group(1)) if m else UPPSC_LIST
+    session.get(UPPSC_LIST, timeout=30)
+    session.get(ad_url, headers={"Referer": UPPSC_LIST}, timeout=30)
+    return ad_url
+
+
 def discover(session: requests.Session) -> List[Dict[str, str]]:
     found: List[Dict[str, str]] = discover_ssc(session) + discover_uppsc(session)
     seen = {f["pdf_url"] for f in found}
@@ -118,6 +127,8 @@ def download_new(session: requests.Session, items: List[Dict[str, str]], limit: 
         if path.exists():
             continue
         try:
+            if item.get("board") == "UPPSC" and not item.get("referer"):
+                item["referer"] = uppsc_open_session(session, item["pdf_url"])
             headers = {"Referer": item["referer"]} if item.get("referer") else {}
             r = session.get(item["pdf_url"], timeout=60, headers=headers)
             r.raise_for_status()
@@ -148,7 +159,13 @@ def _ca_bundle() -> str:
 
 
 def make_session() -> requests.Session:
+    from requests.adapters import HTTPAdapter
+    from urllib3.util.retry import Retry
     s = requests.Session()
     s.verify = _ca_bundle()
+    # Board sites drop connections and TLS handshakes now and then (IBPS: UNEXPECTED_RECORD); retry with backoff.
+    retry = Retry(total=3, connect=3, read=2, backoff_factor=3, status_forcelist=(500, 502, 503, 504), allowed_methods=("GET",))
+    s.mount("https://", HTTPAdapter(max_retries=retry))
+    s.mount("http://", HTTPAdapter(max_retries=retry))
     s.headers["User-Agent"] = USER_AGENT
     return s
