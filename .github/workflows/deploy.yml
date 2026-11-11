@@ -7,6 +7,8 @@ on:
     workflows: ["daily refresh"]
     types: [completed]
   workflow_dispatch:
+  schedule:
+    - cron: "0 4 * * *"   # 09:30 IST: re-render static pages so "days left" stays right even if the refresh failed
 concurrency: { group: deploy, cancel-in-progress: false }
 jobs:
   deploy:
