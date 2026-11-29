@@ -288,5 +288,16 @@
       "source_url": "https://bpsc.bihar.gov.in/",
       "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/f365235b7dcf376f.pdf"
     }
+  },
+  "3bdc587564ae7c21": {
+    "status": "skipped",
+    "note": "too little text, probably a form or a scanned PDF",
+    "date": "2026-11-29",
+    "meta": {
+      "board": "BPSC",
+      "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Kaagaz_20260502_160639877178_BPSC-20260502-zjmn51.pdf",
+      "source_url": "https://bpsc.bihar.gov.in/",
+      "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/3bdc587564ae7c21.pdf"
+    }
   }
 }
