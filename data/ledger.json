@@ -299,5 +299,16 @@
       "source_url": "https://bpsc.bihar.gov.in/",
       "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/3bdc587564ae7c21.pdf"
     }
+  },
+  "1193a4d7452a7da9": {
+    "status": "skipped",
+    "note": "url suggests non-notification document (biodata)",
+    "date": "2026-11-30",
+    "meta": {
+      "board": "SBI",
+      "pdf_url": "https://sbi.co.in/documents/77530/57941334/30112026_BIODATA_SCO-32.pdf/bd222ee8-a1eb-dffe-7981-bb96d2401193?t=1796019497593",
+      "source_url": "https://sbi.co.in/web/careers/current-openings",
+      "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/1193a4d7452a7da9.pdf"
+    }
   }
 }
