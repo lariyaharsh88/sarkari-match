@@ -310,5 +310,16 @@
       "source_url": "https://sbi.co.in/web/careers/current-openings",
       "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/1193a4d7452a7da9.pdf"
     }
+  },
+  "275edd214c603126": {
+    "status": "skipped",
+    "note": "url suggests non-notification document (hindi)",
+    "date": "2026-12-03",
+    "meta": {
+      "board": "SBI",
+      "pdf_url": "https://sbi.co.in/documents/77530/57941334/01122026_SBI+-+CRPD-SCO-2026-27_32+-+Hindi.pdf/e230c462-5474-b42d-c889-24925a105b9c?t=1796104744849",
+      "source_url": "https://sbi.co.in/web/careers/current-openings",
+      "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/275edd214c603126.pdf"
+    }
   }
 }
