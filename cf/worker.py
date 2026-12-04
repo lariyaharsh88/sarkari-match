@@ -6,12 +6,19 @@ Alert subscribers live in KV, one key per subscriber (see web/alerts.py).
 """
 import os
 
+from js import Response
 from workers import WorkerEntrypoint, asgi
 
 ENV_KEYS = ["SITE_URL", "SITE_NAME", "RAZORPAY_KEY_ID", "RAZORPAY_KEY_SECRET", "ALERTS_TOKEN_SECRET",
             "ALERTS_CRON_SECRET", "RESEND_API_KEY", "ALERT_FROM", "ALERT_PRICE_INR", "ALERT_PASS_DAYS",
             "ADMIN_PASSWORD", "CONTACT_EMAIL", "TURNSTILE_SITE_KEY", "TURNSTILE_SECRET"]
 _app = None
+
+# No custom domain/zone here (plain *.workers.dev), so there's no Security > WAF Custom
+# Rules page to block these on -- same no-traffic crawler list as AniLumi's zone-level
+# "Block no-traffic crawlers" rule, checked before the Python app import so a blocked
+# bot never pays FastAPI/Pydantic's multi-second Pyodide cold start.
+BLOCKED_UA_SUBSTRINGS = ("amazonbot", "bytespider", "meta-externalagent", "petalbot", "baiduspider")
 
 
 def get_app(env):
@@ -28,6 +35,9 @@ def get_app(env):
 
 class Default(WorkerEntrypoint):
     async def fetch(self, request):
+        ua = (request.headers.get("User-Agent") or "").lower()
+        if any(s in ua for s in BLOCKED_UA_SUBSTRINGS):
+            return Response.new("Blocked", status=403)
         app = get_app(self.env)
         from web import alerts
         alerts.KV = self.env.SUBSCRIBERS
