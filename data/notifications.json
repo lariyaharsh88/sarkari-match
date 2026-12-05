@@ -2294,5 +2294,67 @@
     "review_reasons": [],
     "extracted_at": "2026-12-04",
     "is_sample": false
+  },
+  {
+    "slug": "uppsc-judicial-service-civil-judge-junior-division-examination-2026",
+    "board": "UPPSC",
+    "title": "U.P. Judicial Service Civil Judge (Junior Division) Examination, 2026",
+    "advt_no": "A-6/E-1/2026",
+    "source_url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
+    "pdf_url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=406&flag=E&FID=954",
+    "published_on": "2026-11-20",
+    "apply_start": "2026-11-20",
+    "apply_end": "2026-12-21",
+    "fee_by_category": {
+      "UR": 125,
+      "EWS": 125,
+      "OBC": 125,
+      "SC": 65,
+      "ST": 65,
+      "PWD": 25
+    },
+    "posts": [
+      {
+        "post_name": "Civil Judge (Junior Division)",
+        "vacancies": 365,
+        "vacancies_by_category": {
+          "UR": 148,
+          "SC": 76,
+          "ST": 7,
+          "OBC": 98,
+          "EWS": 36
+        },
+        "pay_level": "Level-10, (Revised Pay Scale Rs. 77840-136520)",
+        "min_qualification": "graduate",
+        "required_streams": [
+          "law"
+        ],
+        "qualification_text": "The candidate must be a national of India, in accordance with Rule 9 of the Uttar Pradesh Judicial Service Rules, 2001, and must possess a Bachelor of Laws degree from a University established by law in Uttar Pradesh or from any other University in India recognised for this purpose by the Governor. The candidate must be an advocate enrolled under the provisions of the Advocates Act, 1961, and entitled to practice in the court or courts subordinate to the High Court. The candidate must have completed at least one year of legal practice as on the date of publication of the advertisement, or possess such other experience as may be prescribed by law from time to time. The candidate must possess a thorough knowledge of Hindi in Devanagari script.",
+        "age": {
+          "min_age": 22,
+          "max_age": 35,
+          "as_on": "2027-07-01",
+          "relaxation_years": {
+            "SC": 5,
+            "ST": 5,
+            "OBC": 5,
+            "PWD": 15
+          }
+        },
+        "gender_restriction": null,
+        "states": []
+      }
+    ],
+    "total_vacancies": 365,
+    "confidence": {
+      "title": 1.0,
+      "apply_end": 1.0,
+      "posts": 1.0,
+      "fee_by_category": 1.0
+    },
+    "needs_review": false,
+    "review_reasons": [],
+    "extracted_at": "2026-12-05",
+    "is_sample": false
   }
 ]

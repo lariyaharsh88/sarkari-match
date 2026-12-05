@@ -333,5 +333,18 @@
       "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/f84ac6369e790c4a.pdf"
     },
     "needs_review": false
+  },
+  "baa8337dd61f8859": {
+    "status": "stored",
+    "note": "uppsc-judicial-service-civil-judge-junior-division-examination-2026",
+    "date": "2026-12-05",
+    "meta": {
+      "board": "UPPSC",
+      "pdf_url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=406&flag=E&FID=954",
+      "source_url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
+      "referer": "https://uppsc.up.nic.in/OuterPages/View_Advertisement.aspx?ID=406&flag=E",
+      "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/baa8337dd61f8859.pdf"
+    },
+    "needs_review": false
   }
 }
