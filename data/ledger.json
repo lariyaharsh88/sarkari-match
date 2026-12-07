@@ -346,5 +346,16 @@
       "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/baa8337dd61f8859.pdf"
     },
     "needs_review": false
+  },
+  "f80a189277ec8341": {
+    "status": "skipped",
+    "note": "url suggests non-notification document (notice-)",
+    "date": "2026-12-07",
+    "meta": {
+      "board": "BPSC",
+      "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf",
+      "source_url": "https://bpsc.bihar.gov.in/",
+      "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/f80a189277ec8341.pdf"
+    }
   }
 }
