@@ -1532,59 +1532,6 @@
     "is_sample": true
   },
   {
-    "slug": "sbi-specialist-cadre-officer-2026",
-    "board": "SBI",
-    "title": "Recruitment of Specialist Cadre Officer (Engineer Fire)",
-    "advt_no": null,
-    "source_url": "https://sbi.co.in/web/careers/current-openings",
-    "pdf_url": "https://sbi.co.in/documents/77530/57941334/04112026_FINAL+DRAFT+ADVERTISEMENT+CRPD-SCO_29_ENGINEER.pdf/4d1be5a0-727d-61b5-1ea4-85570f437345?t=1793788834905",
-    "published_on": null,
-    "apply_start": "2026-11-04",
-    "apply_end": "2026-11-25",
-    "fee_by_category": {},
-    "posts": [
-      {
-        "post_name": "Assistant Manager JMGS-I Regular - Engineer (Fire)",
-        "vacancies": null,
-        "vacancies_by_category": {
-          "SC": 2,
-          "ST": 1,
-          "OBC": 1,
-          "EWS": 1,
-          "UR": 11
-        },
-        "pay_level": null,
-        "min_qualification": "graduate",
-        "required_streams": [
-          "engineering"
-        ],
-        "qualification_text": "B.E. (Fire) from National Fire Service College (NFSC) Nagpur or B.E./B.Tech. (Safety & Fire Engineering) or B.E./B.Tech (Fire Technology) or equivalent 4 years degree in Fire Safety from UGC recognized University / AICTE approved institution",
-        "age": {
-          "min_age": 21,
-          "max_age": 40,
-          "as_on": null,
-          "relaxation_years": {}
-        },
-        "gender_restriction": null,
-        "states": []
-      }
-    ],
-    "total_vacancies": 17,
-    "confidence": {
-      "title": 0.99,
-      "apply_end": 0.99,
-      "posts": 0.95,
-      "fee_by_category": 0.5
-    },
-    "needs_review": true,
-    "review_reasons": [
-      "extracted by Groq fallback; check before publishing",
-      "low confidence on fee_by_category: 0.50"
-    ],
-    "extracted_at": "2026-11-12",
-    "is_sample": false
-  },
-  {
     "slug": "sbi-specialist-cadre-officers-security-2026",
     "board": "SBI",
     "title": "Recruitment of Specialist Cadre Officer on Regular Basis (Manager / Deputy Manager Security)",
@@ -2355,6 +2302,130 @@
     "needs_review": false,
     "review_reasons": [],
     "extracted_at": "2026-12-05",
+    "is_sample": false
+  },
+  {
+    "slug": "sbi-dgm-incident-response-recruitment-2026",
+    "board": "SBI",
+    "title": "Recruitment of Specialist Cadre Officer on Fixed Term Employment Basis - DGM (Incident Response)",
+    "advt_no": "CRPD/SCO/2026-27/35",
+    "source_url": "https://sbi.co.in/web/careers/current-openings",
+    "pdf_url": "https://sbi.co.in/documents/77530/57941334/FINAL++ADVT+SCO+35++%281%29.pdf/7d8f73bd-bdec-6ff8-e50d-9dfea328a33e?t=1796884969238",
+    "published_on": "2026-12-10",
+    "apply_start": "2026-12-10",
+    "apply_end": "2026-12-31",
+    "fee_by_category": {
+      "UR": 750,
+      "OBC": 750,
+      "EWS": 750,
+      "SC": 0,
+      "ST": 0,
+      "PWD": 0
+    },
+    "posts": [
+      {
+        "post_name": "DGM (Incident Response)",
+        "vacancies": 1,
+        "vacancies_by_category": {
+          "UR": 1
+        },
+        "pay_level": null,
+        "min_qualification": "graduate",
+        "required_streams": [
+          "engineering",
+          "computer_science"
+        ],
+        "qualification_text": "BE / BTech (Computer Science/Computer Science & Engineering / Information Technology / Information Security /Cybersecurity /Electronics / Electronics & Communications / Software Engineering or equivalent degree in above disciplines from a university / Institution / Board recognized by Govt. of India / approved by Govt. Regulatory bodies. OR MCA OR M.E./ MTech / MSc in Computer Science/Computer Science & Engineering / Information Technology / Information Security /Cybersecurity /Electronics / Electronics & Communications / Software Engineering or equivalent degree in above disciplines from a university / Institution / Board recognized by Govt. of India / approved by Govt. Regulatory bodies.",
+        "age": {
+          "min_age": null,
+          "max_age": 50,
+          "as_on": "2026-11-30",
+          "relaxation_years": {}
+        },
+        "gender_restriction": null,
+        "states": []
+      }
+    ],
+    "total_vacancies": 1,
+    "confidence": {
+      "title": 1.0,
+      "apply_end": 1.0,
+      "posts": 1.0,
+      "fee_by_category": 1.0
+    },
+    "needs_review": false,
+    "review_reasons": [],
+    "extracted_at": "2026-12-11",
+    "is_sample": false
+  },
+  {
+    "slug": "sbi-specialist-cadre-officer-2026",
+    "board": "SBI",
+    "title": "Engagement of Specialist Cadre Officer on Fixed Term Employment Basis",
+    "advt_no": "CRPD/SCO/2026-27/33",
+    "source_url": "https://sbi.co.in/web/careers/current-openings",
+    "pdf_url": "https://sbi.co.in/documents/77530/57941334/ADV_CRPD_SCO_2026_27_33.pdf/4f1d2a03-0204-ed57-1ec6-ecc9730c0e6f?t=1796896090090",
+    "published_on": "2026-12-10",
+    "apply_start": "2026-12-10",
+    "apply_end": "2026-12-31",
+    "fee_by_category": {
+      "UR": 750,
+      "EWS": 750,
+      "OBC": 750,
+      "SC": 0,
+      "ST": 0,
+      "PWD": 0
+    },
+    "posts": [
+      {
+        "post_name": "Circle Defence Banking Advisor",
+        "vacancies": 1,
+        "vacancies_by_category": {
+          "OBC": 1
+        },
+        "pay_level": "CTC Rs. 26.95 Lakhs per annum",
+        "min_qualification": "8th",
+        "required_streams": [],
+        "qualification_text": "Not applicable",
+        "age": {
+          "min_age": null,
+          "max_age": 60,
+          "as_on": "2026-11-30",
+          "relaxation_years": {}
+        },
+        "gender_restriction": null,
+        "states": []
+      },
+      {
+        "post_name": "Circle Advisor (Central Armed Police Force)",
+        "vacancies": 1,
+        "vacancies_by_category": {
+          "UR": 1
+        },
+        "pay_level": "CTC Rs. 26.95 Lakhs per annum",
+        "min_qualification": "8th",
+        "required_streams": [],
+        "qualification_text": "Not applicable",
+        "age": {
+          "min_age": null,
+          "max_age": 62,
+          "as_on": "2026-11-30",
+          "relaxation_years": {}
+        },
+        "gender_restriction": null,
+        "states": []
+      }
+    ],
+    "total_vacancies": 2,
+    "confidence": {
+      "title": 1.0,
+      "apply_end": 1.0,
+      "posts": 0.95,
+      "fee_by_category": 1.0
+    },
+    "needs_review": false,
+    "review_reasons": [],
+    "extracted_at": "2026-12-11",
     "is_sample": false
   }
 ]

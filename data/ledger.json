@@ -357,5 +357,40 @@
       "source_url": "https://bpsc.bihar.gov.in/",
       "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/f80a189277ec8341.pdf"
     }
+  },
+  "26608506f761f6b9": {
+    "status": "skipped",
+    "note": "url suggests non-notification document (biodata)",
+    "date": "2026-12-11",
+    "meta": {
+      "board": "SBI",
+      "pdf_url": "https://sbi.co.in/documents/77530/57941334/BIODATA_SCO-2026-27-33.pdf/13e79561-c0c9-41d8-b682-3f7a4d16541a?t=1796896109947",
+      "source_url": "https://sbi.co.in/web/careers/current-openings",
+      "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/26608506f761f6b9.pdf"
+    }
+  },
+  "de2128df3ab3156c": {
+    "status": "stored",
+    "note": "sbi-specialist-cadre-officer-2026",
+    "date": "2026-12-11",
+    "meta": {
+      "board": "SBI",
+      "pdf_url": "https://sbi.co.in/documents/77530/57941334/ADV_CRPD_SCO_2026_27_33.pdf/4f1d2a03-0204-ed57-1ec6-ecc9730c0e6f?t=1796896090090",
+      "source_url": "https://sbi.co.in/web/careers/current-openings",
+      "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/de2128df3ab3156c.pdf"
+    },
+    "needs_review": false
+  },
+  "eea133bee2d0b332": {
+    "status": "stored",
+    "note": "sbi-dgm-incident-response-recruitment-2026",
+    "date": "2026-12-11",
+    "meta": {
+      "board": "SBI",
+      "pdf_url": "https://sbi.co.in/documents/77530/57941334/FINAL++ADVT+SCO+35++%281%29.pdf/7d8f73bd-bdec-6ff8-e50d-9dfea328a33e?t=1796884969238",
+      "source_url": "https://sbi.co.in/web/careers/current-openings",
+      "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/eea133bee2d0b332.pdf"
+    },
+    "needs_review": false
   }
 }
