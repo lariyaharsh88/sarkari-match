@@ -392,5 +392,49 @@
       "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/eea133bee2d0b332.pdf"
     },
     "needs_review": false
+  },
+  "16e8a44fbac6a21c": {
+    "status": "skipped",
+    "note": "url suggests non-notification document (result)",
+    "date": "2026-12-18",
+    "meta": {
+      "board": "BPSC",
+      "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Final-Results-382025-District-Statistical-Officer-Assistant-Director_BPSC-20261123-il0j5w.pdf",
+      "source_url": "https://bpsc.bihar.gov.in/",
+      "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/16e8a44fbac6a21c.pdf"
+    }
+  },
+  "442b582e36afd633": {
+    "status": "skipped",
+    "note": "url suggests non-notification document (notice-)",
+    "date": "2026-12-18",
+    "meta": {
+      "board": "BPSC",
+      "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Disability-Test-of-Disabled-VI-DD-OH-Candidates_BPSC-20261207-jb7oeg.pdf",
+      "source_url": "https://bpsc.bihar.gov.in/",
+      "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/442b582e36afd633.pdf"
+    }
+  },
+  "be0a9c4c42b7ace5": {
+    "status": "skipped",
+    "note": "url suggests non-notification document (result)",
+    "date": "2026-12-18",
+    "meta": {
+      "board": "BPSC",
+      "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-132026-Prosecution-Officer-Preliminary-Examination_BPSC-20261119-d637of.pdf",
+      "source_url": "https://bpsc.bihar.gov.in/",
+      "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/be0a9c4c42b7ace5.pdf"
+    }
+  },
+  "d2f84adffd078879": {
+    "status": "skipped",
+    "note": "too little text, probably a form or a scanned PDF",
+    "date": "2026-12-18",
+    "meta": {
+      "board": "BPSC",
+      "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/NB-2025-06-26-02_BPSC-20250626-vmnwcx.pdf",
+      "source_url": "https://bpsc.bihar.gov.in/",
+      "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/d2f84adffd078879.pdf"
+    }
   }
 }
