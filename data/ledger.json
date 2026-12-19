@@ -436,5 +436,16 @@
       "source_url": "https://bpsc.bihar.gov.in/",
       "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/d2f84adffd078879.pdf"
     }
+  },
+  "96b468c03b8e907a": {
+    "status": "skipped",
+    "note": "url suggests non-notification document (result)",
+    "date": "2026-12-19",
+    "meta": {
+      "board": "BPSC",
+      "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-082026-Research-Officer-Preliminary-Examination_BPSC-20261119-phtmr7.pdf",
+      "source_url": "https://bpsc.bihar.gov.in/",
+      "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/96b468c03b8e907a.pdf"
+    }
   }
 }
