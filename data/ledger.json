@@ -447,5 +447,16 @@
       "source_url": "https://bpsc.bihar.gov.in/",
       "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/96b468c03b8e907a.pdf"
     }
+  },
+  "2726114005e24ca3": {
+    "status": "skipped",
+    "note": "url suggests non-notification document (notice-)",
+    "date": "2026-12-23",
+    "meta": {
+      "board": "BPSC",
+      "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Integrated-72nd-Pre-CCE-Exam_BPSC-20261222-3umnvi.pdf",
+      "source_url": "https://bpsc.bihar.gov.in/",
+      "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/2726114005e24ca3.pdf"
+    }
   }
 }
