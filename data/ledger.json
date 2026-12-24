@@ -458,5 +458,27 @@
       "source_url": "https://bpsc.bihar.gov.in/",
       "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/2726114005e24ca3.pdf"
     }
+  },
+  "8aa556d75285f7d3": {
+    "status": "skipped",
+    "note": "url suggests non-notification document (corrigendum)",
+    "date": "2026-12-24",
+    "meta": {
+      "board": "IBPS",
+      "pdf_url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+      "source_url": "https://www.ibps.in/",
+      "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/8aa556d75285f7d3.pdf"
+    }
+  },
+  "b6ca070ad0b12952": {
+    "status": "skipped",
+    "note": "url suggests non-notification document (corrigendum)",
+    "date": "2026-12-24",
+    "meta": {
+      "board": "IBPS",
+      "pdf_url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+      "source_url": "https://www.ibps.in/",
+      "path": "/home/runner/work/sarkari-match/sarkari-match/data/pdfs/b6ca070ad0b12952.pdf"
+    }
   }
 }
